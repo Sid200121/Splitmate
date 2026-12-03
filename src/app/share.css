@@ -1,0 +1,140 @@
+/* Share amounts compare cleanly; avatars stay circular at every viewport. */
+.avatar {
+  border-color: color-mix(in srgb, var(--avatar) 62%, #26313b);
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--avatar) 19%, transparent),
+    0 2px 10px color-mix(in srgb, var(--avatar) 18%, transparent);
+}
+
+.share-row {
+  min-height: 43px;
+  height: auto;
+  display: grid;
+  grid-template-columns: minmax(112px, 0.86fr) minmax(100px, 1.7fr) 74px;
+  gap: 14px;
+  align-items: center;
+  border-top: 1px solid #26313b;
+}
+
+.share-person {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.share-person > .avatar {
+  flex: 0 0 25px;
+}
+
+.share-person > span:last-child {
+  min-width: 0;
+  flex: 1 1 auto;
+  color: #d3dce2;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.share-person small {
+  color: #81909b;
+  font-size: 9px;
+}
+
+.share-track {
+  height: 8px;
+  overflow: hidden;
+  border: 1px solid #2a3742;
+  border-radius: 99px;
+  background: #19232d;
+  box-shadow: inset 0 1px 2px #0005;
+}
+
+.share-track > span {
+  display: block;
+  height: 100%;
+  min-width: 4px;
+  border-radius: inherit;
+  box-shadow: 0 0 10px currentColor;
+  transition: width 240ms ease;
+}
+
+.share-row > strong {
+  color: #e0e7eb;
+  font-size: 10px;
+  font-weight: 600;
+  text-align: right;
+  white-space: nowrap;
+}
+
+@media (max-width: 780px) {
+  .share-row {
+    grid-template-columns: minmax(90px, 0.9fr) minmax(64px, 1fr) 65px;
+    gap: 9px;
+  }
+}
+
+.review-shares > div {
+  min-height: 43px;
+  height: auto;
+  display: grid;
+  grid-template-columns: minmax(112px, 0.86fr) minmax(100px, 1.7fr) 74px;
+  gap: 14px;
+  align-items: center;
+}
+
+.review-shares > div > .review-share-person {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #aeb9c0;
+  font-size: 9px;
+}
+
+.review-share-person > .avatar {
+  flex: 0 0 25px;
+}
+
+.review-share-person > span:last-child {
+  min-width: 0;
+  flex: 1 1 auto;
+  white-space: nowrap;
+}
+
+.review-shares > div > .review-share-track {
+  min-width: 0;
+  height: 8px;
+  overflow: hidden;
+  border: 1px solid #2a3742;
+  border-radius: 99px;
+  background: #19232d;
+  box-shadow: inset 0 1px 2px #0005;
+}
+
+.review-share-track > i {
+  display: block;
+  height: 100%;
+  min-width: 4px;
+  border-radius: inherit;
+  transition: width 240ms ease;
+}
+
+.review-shares > div > strong {
+  color: #e0e7eb;
+  font-size: 10px;
+  font-weight: 600;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.ocr-error { color: #f09ca1 !important; }
+.ocr-success { color: #8ee1b7 !important; }
+.ocr-spinner { width: 20px; height: 20px; border: 2px solid #345648; border-top-color: #88e3b7; border-radius: 50%; animation: ocr-spin .7s linear infinite; }
+.upload-reading { border-style: solid; border-color: #47755f; }
+@keyframes ocr-spin { to { transform: rotate(360deg); } }
+
+@media (max-width: 780px) {
+  .review-shares > div {
+    grid-template-columns: minmax(90px, 0.9fr) minmax(64px, 1fr) 65px;
+    gap: 9px;
+  }
+}
